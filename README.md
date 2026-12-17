@@ -1,6 +1,42 @@
 # Echo
 
-Echo is a multi-agent people-analytics prototype for managers, built for the GWU Practicum (Gallup employee-engagement case). A manager asks a question about their team in a chat UI; Echo answers from scoped HR and operations data, with citations, charts and an independent review. All employee data is synthetic. Echo supports human review; it does not make personnel decisions.
+**Echo helps a manager see the work on their team that never got recognized, and draft the thank-you.**
+
+Echo is a multi-agent people-analytics prototype for managers, built for the GWU Practicum Case Competition (the Gallup employee-engagement case). A manager asks a question about their team in a chat UI; Echo answers from scoped HR and operations data, with citations, charts and an independent review. All employee data is synthetic. Echo supports human review; it does not make personnel decisions.
+
+![Echo poster](docs/poster/Echo-poster-preview.jpg)
+
+## Why
+
+One of Gallup's Q12 engagement questions asks whether an employee received recognition or praise for good work in the last seven days. A manager can only thank work they know about, and work done for other teams often never reaches them. In the synthetic dataset, one team gave 174 pieces of help to other teams and 104 of them had no thank-you recorded anywhere. Echo finds that work from the records and drafts the note; the manager decides what to send.
+
+Not claimed: that Echo improves engagement or retention. The data is synthetic and this is a prototype; whether it changes outcomes is what a real pilot would test.
+
+## Poster and slides
+
+- Poster (48 x 36 in): [docs/poster/Echo-poster-48x36.pdf](docs/poster/Echo-poster-48x36.pdf)
+- Final presentation slides: [docs/slides/Echo-final-presentation.pptx](docs/slides/Echo-final-presentation.pptx)
+
+## How it works
+
+Six agents share one workflow. The numbers come from code over the data, not from the language model, and a Verifier checks claims against the records before an answer is shown (see [Agents](#agents)).
+
+| Layer | Technology |
+| --- | --- |
+| Manager UI | React 19, TypeScript, Vite, Tailwind CSS |
+| Backend | FastAPI (Python), served with uvicorn |
+| Agents | Python; Azure OpenAI (GW Azure AI Foundry, Responses API) with interchangeable model connections |
+| Data | SQLite built from synthetic CSV tables (about 948,000 rows across 27 tables for 2,500 employees) |
+| Executive deck export | python-pptx, plus an in-app Present view |
+| Modes | Demo (recorded answers, no credentials needed) and Live AI (needs a GW Azure connection) |
+
+## Team
+
+Built by a five-person GWU team: Rafay, Percy, Tanya, Aaron and Jenny. The team repository is [percyroggwu/echo-practicum](https://github.com/percyroggwu/echo-practicum); this repository is a copy kept up to date with it, plus the poster and slides under `docs/`.
+
+## Credits and notices
+
+The case competition was sponsored by Gallup, which provided the case and the data. Gallup and Q12 are trademarks of Gallup, Inc.; this project is a student prototype and is not endorsed by Gallup. The Gallup handouts and course materials are not redistributed here.
 
 ## Important: how to run Echo
 

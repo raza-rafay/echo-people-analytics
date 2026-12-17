@@ -9,6 +9,8 @@
 # The manager website (frontend and backend) and the goal-review data extension.
 !/Echo_UI/
 !/data_extensions/
+# Poster, slides and brand assets for the project showcase.
+!/docs/
 
 /Agent_Echo/*
 !/Agent_Echo/agents/
