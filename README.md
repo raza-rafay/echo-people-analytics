@@ -36,7 +36,7 @@ Built by a five-person GWU team: Rafay, Percy, Tanya, Aaron and Jenny. The team 
 
 ## Credits and notices
 
-The case competition was sponsored by Gallup, which provided the case and the data. Gallup and Q12 are trademarks of Gallup, Inc.; this project is a student prototype and is not endorsed by Gallup. The Gallup handouts and course materials are not redistributed here.
+The case competition was sponsored by Gallup, which provided the case. Gallup and Q12 are trademarks of Gallup, Inc.; this project is a student prototype and is not endorsed by Gallup. The Gallup handouts and course materials are not redistributed here.
 
 ## Important: how to run Echo
 
